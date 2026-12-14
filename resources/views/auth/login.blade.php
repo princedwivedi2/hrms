@@ -1,0 +1,3 @@
+@extends('layout')
+@section('title','Sign in')
+@section('content')<div class="card"><div class="eyebrow">A better working day</div><h1>Welcome back.</h1><p>Sign in to your people workspace.</p><form method="post" action="{{ route('login.store') }}">@csrf<label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="username" value="{{ old('email') }}" required autofocus><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required><div class="form-actions"><button style="width:100%">Sign in</button></div></form><p>Need access? Contact your HR administrator.</p></div>@endsection

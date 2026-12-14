@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "public/hrms.css"
+        ],
+        "createdAt": "2026-10-17T10:51:47.973Z",
+        "reason": "Agent review: existing .calendar-event category border matches the calendar legend in resources/views/calendar/index.blade.php; git diff confirms it predates the SweetAlert change. Preserve this domain-specific category indicator."
+      }
+    ]
+  }
+}
